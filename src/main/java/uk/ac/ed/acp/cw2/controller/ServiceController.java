@@ -38,4 +38,9 @@ public class ServiceController {
         return "s12345678";
     }
 
+    @GetMapping("/demo")
+    public String demo() {
+        return "demo";
+    }
+
 }
